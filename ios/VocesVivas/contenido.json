@@ -1,0 +1,555 @@
+{
+  "nota": "Datos de ejemplo para la práctica P14. Las cifras de hablantes son aproximadas (Censo 2020, INEGI) y el grado de riesgo sigue la clasificación del INALI. Antes de usarse en el proyecto final deben cargarse del catálogo oficial.",
+  "lenguas": [
+    {
+      "id": "nahuatl",
+      "nombre": "Náhuatl",
+      "autonimo": "nāhuatlahtōlli",
+      "familia": "Yuto-nahua",
+      "region": "Puebla, Veracruz, Hidalgo, Guerrero",
+      "hablantes": 1651000,
+      "riesgo": "no inmediato",
+      "lat": 20.2,
+      "lon": -98.0
+    },
+    {
+      "id": "maya",
+      "nombre": "Maya",
+      "autonimo": "maaya t'aan",
+      "familia": "Maya",
+      "region": "Yucatán, Campeche, Quintana Roo",
+      "hablantes": 774000,
+      "riesgo": "no inmediato",
+      "lat": 20.3,
+      "lon": -89.0
+    },
+    {
+      "id": "tseltal",
+      "nombre": "Tseltal",
+      "autonimo": "bats'il k'op",
+      "familia": "Maya",
+      "region": "Chiapas",
+      "hablantes": 589000,
+      "riesgo": "no inmediato",
+      "lat": 16.8,
+      "lon": -92.3
+    },
+    {
+      "id": "tsotsil",
+      "nombre": "Tsotsil",
+      "autonimo": "bats'i k'op",
+      "familia": "Maya",
+      "region": "Chiapas",
+      "hablantes": 550000,
+      "riesgo": "no inmediato",
+      "lat": 16.9,
+      "lon": -92.7
+    },
+    {
+      "id": "mixteco",
+      "nombre": "Mixteco",
+      "autonimo": "tu'un savi",
+      "familia": "Oto-mangue",
+      "region": "Oaxaca, Guerrero, Puebla",
+      "hablantes": 526000,
+      "riesgo": "mediano",
+      "lat": 17.2,
+      "lon": -97.5
+    },
+    {
+      "id": "zapoteco",
+      "nombre": "Zapoteco",
+      "autonimo": "diidxazá",
+      "familia": "Oto-mangue",
+      "region": "Oaxaca",
+      "hablantes": 490000,
+      "riesgo": "mediano",
+      "lat": 16.7,
+      "lon": -96.3
+    },
+    {
+      "id": "otomi",
+      "nombre": "Otomí",
+      "autonimo": "hñähñu",
+      "familia": "Oto-mangue",
+      "region": "Hidalgo, Estado de México, Querétaro",
+      "hablantes": 298000,
+      "riesgo": "mediano",
+      "lat": 20.3,
+      "lon": -99.2
+    },
+    {
+      "id": "totonaco",
+      "nombre": "Totonaco",
+      "autonimo": "tachiwīn",
+      "familia": "Totonaco-tepehua",
+      "region": "Veracruz, Puebla",
+      "hablantes": 256000,
+      "riesgo": "no inmediato",
+      "lat": 20.1,
+      "lon": -97.4
+    },
+    {
+      "id": "mazateco",
+      "nombre": "Mazateco",
+      "autonimo": "ha shuta enima",
+      "familia": "Oto-mangue",
+      "region": "Oaxaca",
+      "hablantes": 237000,
+      "riesgo": "no inmediato",
+      "lat": 18.1,
+      "lon": -96.8
+    },
+    {
+      "id": "huasteco",
+      "nombre": "Huasteco",
+      "autonimo": "tének",
+      "familia": "Maya",
+      "region": "San Luis Potosí, Veracruz",
+      "hablantes": 168000,
+      "riesgo": "no inmediato",
+      "lat": 21.7,
+      "lon": -98.8
+    },
+    {
+      "id": "chinanteco",
+      "nombre": "Chinanteco",
+      "autonimo": "jujmi",
+      "familia": "Oto-mangue",
+      "region": "Oaxaca",
+      "hablantes": 153000,
+      "riesgo": "no inmediato",
+      "lat": 17.6,
+      "lon": -96.2
+    },
+    {
+      "id": "purepecha",
+      "nombre": "Purépecha",
+      "autonimo": "p'urhepecha",
+      "familia": "Aislada",
+      "region": "Michoacán",
+      "hablantes": 142000,
+      "riesgo": "mediano",
+      "lat": 19.6,
+      "lon": -101.8
+    },
+    {
+      "id": "tarahumara",
+      "nombre": "Tarahumara",
+      "autonimo": "rarámuri",
+      "familia": "Yuto-nahua",
+      "region": "Chihuahua",
+      "hablantes": 91000,
+      "riesgo": "mediano",
+      "lat": 27.5,
+      "lon": -107.5
+    },
+    {
+      "id": "huichol",
+      "nombre": "Huichol",
+      "autonimo": "wixárika",
+      "familia": "Yuto-nahua",
+      "region": "Jalisco, Nayarit, Durango",
+      "hablantes": 60000,
+      "riesgo": "no inmediato",
+      "lat": 22.1,
+      "lon": -104.3
+    },
+    {
+      "id": "mayo",
+      "nombre": "Mayo",
+      "autonimo": "yoremnokki",
+      "familia": "Yuto-nahua",
+      "region": "Sonora, Sinaloa",
+      "hablantes": 38000,
+      "riesgo": "alto",
+      "lat": 27.0,
+      "lon": -109.4
+    },
+    {
+      "id": "yaqui",
+      "nombre": "Yaqui",
+      "autonimo": "yoem noki",
+      "familia": "Yuto-nahua",
+      "region": "Sonora",
+      "hablantes": 19000,
+      "riesgo": "alto",
+      "lat": 27.6,
+      "lon": -110.3
+    },
+    {
+      "id": "chontaloax",
+      "nombre": "Chontal de Oaxaca",
+      "autonimo": "slijuala xanuc",
+      "familia": "Chontal de Oaxaca",
+      "region": "Oaxaca",
+      "hablantes": 5000,
+      "riesgo": "alto",
+      "lat": 16.2,
+      "lon": -95.8
+    },
+    {
+      "id": "seri",
+      "nombre": "Seri",
+      "autonimo": "cmiique iitom",
+      "familia": "Seri",
+      "region": "Sonora",
+      "hablantes": 720,
+      "riesgo": "muy alto",
+      "lat": 29.0,
+      "lon": -112.1
+    },
+    {
+      "id": "kiliwa",
+      "nombre": "Kiliwa",
+      "autonimo": "ko'lew",
+      "familia": "Cochimí-yumana",
+      "region": "Baja California",
+      "hablantes": 76,
+      "riesgo": "muy alto",
+      "lat": 31.5,
+      "lon": -115.6
+    },
+    {
+      "id": "ayapaneco",
+      "nombre": "Ayapaneco",
+      "autonimo": "numte oote",
+      "familia": "Mixe-zoque",
+      "region": "Tabasco",
+      "hablantes": 20,
+      "riesgo": "muy alto",
+      "lat": 18.0,
+      "lon": -93.9
+    }
+  ],
+  "lecciones": [
+    {
+      "id": "nah-u1-l1",
+      "lengua": "Náhuatl",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "Saludos",
+      "orden": 1,
+      "palabras": [
+        {
+          "id": "nah-piyali",
+          "termino": "piyali",
+          "traduccion": "hola",
+          "audio": "piyali"
+        },
+        {
+          "id": "nah-tlazcamati",
+          "termino": "tlazcamati",
+          "traduccion": "gracias",
+          "audio": "tlazcamati"
+        },
+        {
+          "id": "nah-kema",
+          "termino": "kema",
+          "traduccion": "sí",
+          "audio": "kema"
+        },
+        {
+          "id": "nah-amo",
+          "termino": "amo",
+          "traduccion": "no",
+          "audio": "amo"
+        },
+        {
+          "id": "nah-kuali",
+          "termino": "kuali",
+          "traduccion": "bueno",
+          "audio": "kuali"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "nah-u1-l2",
+      "lengua": "Náhuatl",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "La familia",
+      "orden": 2,
+      "palabras": [
+        {
+          "id": "nah-tlakatl",
+          "termino": "tlakatl",
+          "traduccion": "hombre",
+          "audio": "tlakatl"
+        },
+        {
+          "id": "nah-siwatl",
+          "termino": "siwatl",
+          "traduccion": "mujer",
+          "audio": "siwatl"
+        },
+        {
+          "id": "nah-konetl",
+          "termino": "konetl",
+          "traduccion": "niño",
+          "audio": "konetl"
+        },
+        {
+          "id": "nah-nantli",
+          "termino": "nantli",
+          "traduccion": "madre",
+          "audio": "nantli"
+        },
+        {
+          "id": "nah-tahtli",
+          "termino": "tahtli",
+          "traduccion": "padre",
+          "audio": "tahtli"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "nah-u2-l1",
+      "lengua": "Náhuatl",
+      "unidad": 2,
+      "unidadTitulo": "El mundo",
+      "titulo": "La naturaleza",
+      "orden": 3,
+      "palabras": [
+        {
+          "id": "nah-atl",
+          "termino": "atl",
+          "traduccion": "agua",
+          "audio": "atl"
+        },
+        {
+          "id": "nah-tonatiuh",
+          "termino": "tonatiuh",
+          "traduccion": "sol",
+          "audio": "tonatiuh"
+        },
+        {
+          "id": "nah-metztli",
+          "termino": "metztli",
+          "traduccion": "luna",
+          "audio": "metztli"
+        },
+        {
+          "id": "nah-xochitl",
+          "termino": "xochitl",
+          "traduccion": "flor",
+          "audio": "xochitl"
+        },
+        {
+          "id": "nah-ehecatl",
+          "termino": "ehecatl",
+          "traduccion": "viento",
+          "audio": "ehecatl"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "nah-u2-l2",
+      "lengua": "Náhuatl",
+      "unidad": 2,
+      "unidadTitulo": "El mundo",
+      "titulo": "La casa",
+      "orden": 4,
+      "palabras": [
+        {
+          "id": "nah-calli",
+          "termino": "calli",
+          "traduccion": "casa",
+          "audio": "calli"
+        },
+        {
+          "id": "nah-michin",
+          "termino": "michin",
+          "traduccion": "pez",
+          "audio": "michin"
+        },
+        {
+          "id": "nah-tototl",
+          "termino": "tototl",
+          "traduccion": "pájaro",
+          "audio": "tototl"
+        },
+        {
+          "id": "nah-itzcuintli",
+          "termino": "itzcuintli",
+          "traduccion": "perro",
+          "audio": "itzcuintli"
+        },
+        {
+          "id": "nah-tlaxcalli",
+          "termino": "tlaxcalli",
+          "traduccion": "tortilla",
+          "audio": "tlaxcalli"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "may-u1-l1",
+      "lengua": "Maya yucateco",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "Saludos",
+      "orden": 1,
+      "palabras": [
+        {
+          "id": "may-baax",
+          "termino": "ba'ax ka wa'alik",
+          "traduccion": "hola",
+          "audio": "baaxkawaalik"
+        },
+        {
+          "id": "may-dyos",
+          "termino": "dyos bo'otik",
+          "traduccion": "gracias",
+          "audio": "dyosbootik"
+        },
+        {
+          "id": "may-maalob",
+          "termino": "ma'alob",
+          "traduccion": "bien",
+          "audio": "maalob"
+        },
+        {
+          "id": "may-jeele",
+          "termino": "je'ele'",
+          "traduccion": "sí",
+          "audio": "jeele"
+        },
+        {
+          "id": "may-maa",
+          "termino": "ma'",
+          "traduccion": "no",
+          "audio": "maa"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "may-u1-l2",
+      "lengua": "Maya yucateco",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "La familia",
+      "orden": 2,
+      "palabras": [
+        {
+          "id": "may-wiinik",
+          "termino": "wíinik",
+          "traduccion": "hombre",
+          "audio": "wiinik"
+        },
+        {
+          "id": "may-koolel",
+          "termino": "ko'olel",
+          "traduccion": "mujer",
+          "audio": "koolel"
+        },
+        {
+          "id": "may-paal",
+          "termino": "paal",
+          "traduccion": "niño",
+          "audio": "paal"
+        },
+        {
+          "id": "may-naa",
+          "termino": "na'",
+          "traduccion": "madre",
+          "audio": "naa"
+        },
+        {
+          "id": "may-taata",
+          "termino": "taata",
+          "traduccion": "padre",
+          "audio": "taata"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "may-u2-l1",
+      "lengua": "Maya yucateco",
+      "unidad": 2,
+      "unidadTitulo": "El mundo",
+      "titulo": "La naturaleza",
+      "orden": 3,
+      "palabras": [
+        {
+          "id": "may-jaa",
+          "termino": "ja'",
+          "traduccion": "agua",
+          "audio": "jaa"
+        },
+        {
+          "id": "may-kiin",
+          "termino": "k'iin",
+          "traduccion": "sol",
+          "audio": "kiin"
+        },
+        {
+          "id": "may-uj",
+          "termino": "uj",
+          "traduccion": "luna",
+          "audio": "uj"
+        },
+        {
+          "id": "may-nikte",
+          "termino": "nikte'",
+          "traduccion": "flor",
+          "audio": "nikte"
+        },
+        {
+          "id": "may-iik",
+          "termino": "iik'",
+          "traduccion": "viento",
+          "audio": "iik"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    },
+    {
+      "id": "may-u2-l2",
+      "lengua": "Maya yucateco",
+      "unidad": 2,
+      "unidadTitulo": "El mundo",
+      "titulo": "La casa",
+      "orden": 4,
+      "palabras": [
+        {
+          "id": "may-naj",
+          "termino": "naj",
+          "traduccion": "casa",
+          "audio": "naj"
+        },
+        {
+          "id": "may-kay",
+          "termino": "kay",
+          "traduccion": "pez",
+          "audio": "kay"
+        },
+        {
+          "id": "may-chiich",
+          "termino": "ch'íich'",
+          "traduccion": "pájaro",
+          "audio": "chiich"
+        },
+        {
+          "id": "may-peek",
+          "termino": "peek'",
+          "traduccion": "perro",
+          "audio": "peek"
+        },
+        {
+          "id": "may-waaj",
+          "termino": "waaj",
+          "traduccion": "tortilla",
+          "audio": "waaj"
+        }
+      ],
+      "variante": "contenido de ejemplo, sin validar por hablantes"
+    }
+  ]
+}
