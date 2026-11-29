@@ -1,6 +1,8 @@
 # Voces Vivas
 
-App iOS nativa para **aprender lenguas indígenas de México** y conocer los pueblos que las hablan. Dos cursos —náhuatl y maya yucateco—, 8 lecciones, 40 palabras con audio, y un mapa con 20 lenguas del país.
+App iOS nativa para **aprender lenguas indígenas de México** y conocer los pueblos que las hablan. El curso es un **viaje**: cada lengua se aprende recorriendo los pueblos donde se habla, y cada lección terminada deja una **estampilla sellada** en un pasaporte.
+
+Tres cursos —náhuatl, maya yucateco y zapoteco del Istmo—, 10 lecciones repartidas en 5 destinos, 50 palabras con audio, y un mapa con 20 lenguas del país.
 
 **Todo funciona sin conexión.** No hay cuentas, no se piden datos personales y la app no cobra nada.
 
@@ -12,10 +14,18 @@ Proyecto final de la materia de Aplicaciones Móviles.
 
 | | |
 |---|---|
-| **Aprende** | Una ruta de lecciones que se desbloquean una tras otra, con racha, puntos y palabra del día |
+| **Viaje** | El pasaporte y sus paradas: un pueblo real por unidad, con sus estampillas, la racha, los puntos y la postal del día. Con el GPS, cada parada dice a cuántos kilómetros está de ti |
 | **Repasar** | Repetición espaciada: cada palabra vuelve a los 1, 2, 4, 7 o 15 días según cuántas veces la aciertes |
 | **Mapa** | 20 lenguas ubicadas y coloreadas por su grado de riesgo de desaparición; con el GPS, las ordena por cercanía |
 | **Perfil** | Racha, puntos, avance por curso y seis medallas |
+
+### El viaje
+
+![El pasaporte, otro curso y una estampilla recién sellada](capturas/mosaico-viaje.png)
+
+Las unidades son **paradas**: Cuetzalan del Progreso, Milpa Alta, Valladolid, Felipe Carrillo Puerto y Juchitán de Zaragoza. Las lecciones son **estampillas** que se pegan en la página de su parada, y al terminarlas quedan selladas con la fecha —en naranja si hubo errores, en dorado si no—. Cuando se sellan todas las de una parada, la página muestra la palomita *Visitado*.
+
+Todo el pasaporte está dibujado con código: las grecas escalonadas y el borde dentado de las estampillas son `Shape` de SwiftUI, no imágenes.
 
 ### Las lecciones
 
@@ -54,11 +64,11 @@ El `.xcodeproj` se genera con [XcodeGen](https://github.com/yonaskolb/XcodeGen) 
 
 ## Cómo está hecho
 
-Swift y SwiftUI, 37 archivos y unas 2,300 líneas, en seis capas donde cada una solo conoce a la de abajo:
+Swift y SwiftUI, 40 archivos y unas 2,600 líneas, en seis capas donde cada una solo conoce a la de abajo:
 
 | Carpeta | Qué contiene |
 |---|---|
-| `Modelos/` | `Palabra`, `Leccion`, `Unidad`, `Lengua`, `Ejercicio`, `Logro` |
+| `Modelos/` | `Palabra`, `Leccion`, `Unidad`, `Destino`, `Lengua`, `Ejercicio`, `Logro` |
 | `Datos/` | `ContenidoRepositorio` lee el JSON; `ProgresoRepositorio` guarda el avance |
 | `Servicios/` | `Puntos`, `RachaServicio`, `RepasoServicio`, `GeneradorEjercicios`, `Reproductor`, `Ubicacion`, `Notificaciones` |
 | `VistaModelos/` | Uno por pantalla |
@@ -71,13 +81,15 @@ Solo frameworks del sistema: SwiftUI, Foundation, AVFoundation, CoreLocation, Ma
 
 ## Agregar una lengua
 
-No hay que programar. Se edita `ios/VocesVivas/contenido.json`, se agregan los `.m4a` a `ios/VocesVivas/Audio/` y la lengua aparece sola en el selector con sus unidades y su ruta.
+No hay que programar. Se edita `ios/VocesVivas/contenido.json` —cada lección lleva su `destino` con nombre, estado y coordenadas—, se agregan los `.m4a` a `ios/VocesVivas/Audio/` y el viaje aparece solo en el selector con sus paradas y sus estampillas.
+
+Así se agregó el curso de zapoteco del Istmo: dos lecciones, diez palabras, diez audios y una parada nueva, **sin tocar una línea de Swift**.
 
 ## Dos advertencias importantes
 
 **El audio no es de hablantes nativos.** Se generó con voz sintética, dándole a cada palabra una reescritura fonética. Sirve para probar el reproductor y **no sirve para aprender pronunciación**. Sustituirlo por grabaciones hechas con permiso de la comunidad es la tarea pendiente más importante del proyecto.
 
-**El contenido lingüístico no está validado.** Las 40 palabras son vocabulario documentado y de uso común, pero ningún hablante las ha revisado. La app lo advierte en pantalla.
+**El contenido lingüístico no está validado.** Las 50 palabras son vocabulario documentado y de uso común, tomado de referencias publicadas, pero ningún hablante las ha revisado. La app lo advierte en pantalla y siempre declara la variante que está enseñando.
 
 Las cifras de hablantes son aproximadas del Censo 2020 del INEGI y el grado de riesgo sigue la clasificación del INALI; deben cargarse del catálogo oficial antes de cualquier uso real. Los puntos del mapa marcan una región de referencia, no una frontera.
 

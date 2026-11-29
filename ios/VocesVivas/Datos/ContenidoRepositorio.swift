@@ -37,14 +37,16 @@ final class ContenidoRepositorio {
         return vistas
     }
 
-    /// Las unidades de una lengua, ordenadas, con sus lecciones ordenadas.
+    /// Las paradas del viaje de una lengua, en orden, con sus lecciones ordenadas.
     func unidades(de lengua: String) -> [Unidad] {
         let suyas = lecciones.filter { $0.lengua == lengua }
         let numeros = Set(suyas.map(\.unidad)).sorted()
         return numeros.map { numero in
             let lecciones = suyas.filter { $0.unidad == numero }.sorted { $0.orden < $1.orden }
+            let primera = lecciones.first
             return Unidad(lengua: lengua, numero: numero,
-                          titulo: lecciones.first?.unidadTitulo ?? "Unidad \(numero)",
+                          titulo: primera?.unidadTitulo ?? "Parada \(numero)",
+                          destino: primera?.destino ?? Destino(nombre: "Sin destino", estado: "", lat: 0, lon: 0),
                           lecciones: lecciones)
         }
     }

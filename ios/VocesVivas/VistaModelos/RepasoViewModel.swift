@@ -22,7 +22,9 @@ final class RepasoViewModel: ObservableObject {
     func sesion() -> Leccion {
         Leccion(id: "repaso", lengua: "Repaso", unidad: 0, unidadTitulo: "Repaso",
                 titulo: "Repaso del día", orden: 0,
-                variante: "palabras que ya viste", palabras: pendientes)
+                variante: "palabras que ya viste",
+                destino: Destino(nombre: "Tu cuaderno", estado: "", lat: 0, lon: 0),
+                palabras: pendientes)
     }
 
     func ejercicios() -> [Ejercicio] {

@@ -1,8 +1,8 @@
 import Foundation
 
-/// Decide qué curso se está viendo y arma la ruta de unidades y lecciones.
+/// Decide qué viaje se está recorriendo y arma sus paradas con sus lecciones.
 @MainActor
-final class RutaViewModel: ObservableObject {
+final class ViajeViewModel: ObservableObject {
     @Published var lenguaElegida: String {
         didSet { UserDefaults.standard.set(lenguaElegida, forKey: Self.clave) }
     }
@@ -13,13 +13,14 @@ final class RutaViewModel: ObservableObject {
     init(contenido: ContenidoRepositorio = .compartido) {
         self.contenido = contenido
         let guardada = UserDefaults.standard.string(forKey: Self.clave)
-        lenguaElegida = guardada ?? contenido.lenguasConCurso.first ?? ""
+        let disponibles = contenido.lenguasConCurso
+        lenguaElegida = (guardada.flatMap { disponibles.contains($0) ? $0 : nil }) ?? disponibles.first ?? ""
     }
 
     var lenguasDisponibles: [String] { contenido.lenguasConCurso }
-    var unidades: [Unidad] { contenido.unidades(de: lenguaElegida) }
+    var paradas: [Unidad] { contenido.unidades(de: lenguaElegida) }
     var nota: String { contenido.nota }
-    var variante: String { unidades.first?.lecciones.first?.variante ?? "" }
+    var variante: String { paradas.first?.lecciones.first?.variante ?? "" }
 
     func palabraDelDia() -> Palabra { contenido.palabraDelDia() }
 

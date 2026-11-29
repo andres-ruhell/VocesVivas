@@ -6,8 +6,8 @@ struct ContentView: View {
 
     var body: some View {
         TabView {
-            RutaView()
-                .tabItem { Label("Aprende", systemImage: "book.fill") }
+            ViajeView()
+                .tabItem { Label("Viaje", systemImage: "signpost.right.fill") }
             RepasoView(progreso: progreso)
                 .tabItem { Label("Repasar", systemImage: "arrow.triangle.2.circlepath") }
             MapaView()

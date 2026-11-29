@@ -22,7 +22,7 @@ final class PerfilViewModel: ObservableObject {
         [
             Dato(valor: "\(progreso.palabrasVistas)", etiqueta: "palabras vistas", icono: "text.book.closed.fill"),
             Dato(valor: "\(progreso.estado.xp)", etiqueta: "puntos XP", icono: "bolt.fill"),
-            Dato(valor: "\(progreso.totalLeccionesTerminadas)", etiqueta: "lecciones", icono: "book.fill"),
+            Dato(valor: "\(progreso.totalLeccionesTerminadas)", etiqueta: "estampillas", icono: "mappin.and.ellipse"),
             Dato(valor: "\(progreso.palabrasDominadas)", etiqueta: "palabras dominadas", icono: "checkmark.seal.fill")
         ]
     }

@@ -13,6 +13,13 @@ enum Tema {
     static let gris         = Color(.systemGray5)
     static let grisTexto    = Color(.secondaryLabel)
 
+    // Los colores del pasaporte: papel, tinta y el rojo del sello.
+    static let papel        = Color(red: 0.97, green: 0.95, blue: 0.90)
+    static let papelSombra  = Color(red: 0.89, green: 0.86, blue: 0.79)
+    static let tinta        = Color(red: 0.16, green: 0.27, blue: 0.24)
+    static let tintaSuave   = Color(red: 0.42, green: 0.49, blue: 0.46)
+    static let terracota    = Color(red: 0.72, green: 0.33, blue: 0.19)
+
     static let riesgoMuyAlto = Color(red: 0.84, green: 0.23, blue: 0.20)
     static let riesgoAlto    = Color(red: 0.93, green: 0.49, blue: 0.19)
     static let riesgoMediano = Color(red: 0.94, green: 0.76, blue: 0.22)

@@ -1,5 +1,5 @@
 {
-  "nota": "Datos de ejemplo para la práctica P14. Las cifras de hablantes son aproximadas (Censo 2020, INEGI) y el grado de riesgo sigue la clasificación del INALI. Antes de usarse en el proyecto final deben cargarse del catálogo oficial.",
+  "nota": "Contenido de ejemplo con fines escolares. Las palabras se tomaron de referencias publicadas y todavía no las revisa ningún hablante; los audios son voz sintética del sistema, no grabaciones de hablantes nativos. Las cifras de hablantes son aproximadas (Censo 2020, INEGI) y el grado de riesgo sigue la clasificación del INALI.",
   "lenguas": [
     {
       "id": "nahuatl",
@@ -262,7 +262,13 @@
           "audio": "kuali"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Cuetzalan del Progreso",
+        "estado": "Puebla",
+        "lat": 20.0197,
+        "lon": -97.5211
+      }
     },
     {
       "id": "nah-u1-l2",
@@ -303,7 +309,13 @@
           "audio": "tahtli"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Cuetzalan del Progreso",
+        "estado": "Puebla",
+        "lat": 20.0197,
+        "lon": -97.5211
+      }
     },
     {
       "id": "nah-u2-l1",
@@ -344,7 +356,13 @@
           "audio": "ehecatl"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Milpa Alta",
+        "estado": "Ciudad de México",
+        "lat": 19.1925,
+        "lon": -99.0233
+      }
     },
     {
       "id": "nah-u2-l2",
@@ -385,7 +403,13 @@
           "audio": "tlaxcalli"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Milpa Alta",
+        "estado": "Ciudad de México",
+        "lat": 19.1925,
+        "lon": -99.0233
+      }
     },
     {
       "id": "may-u1-l1",
@@ -426,7 +450,13 @@
           "audio": "maa"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Valladolid",
+        "estado": "Yucatán",
+        "lat": 20.6896,
+        "lon": -88.2011
+      }
     },
     {
       "id": "may-u1-l2",
@@ -467,7 +497,13 @@
           "audio": "taata"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Valladolid",
+        "estado": "Yucatán",
+        "lat": 20.6896,
+        "lon": -88.2011
+      }
     },
     {
       "id": "may-u2-l1",
@@ -508,7 +544,13 @@
           "audio": "iik"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Felipe Carrillo Puerto",
+        "estado": "Quintana Roo",
+        "lat": 19.5783,
+        "lon": -88.045
+      }
     },
     {
       "id": "may-u2-l2",
@@ -549,7 +591,107 @@
           "audio": "waaj"
         }
       ],
-      "variante": "contenido de ejemplo, sin validar por hablantes"
+      "variante": "contenido de ejemplo, sin validar por hablantes",
+      "destino": {
+        "nombre": "Felipe Carrillo Puerto",
+        "estado": "Quintana Roo",
+        "lat": 19.5783,
+        "lon": -88.045
+      }
+    },
+    {
+      "id": "zap-u1-l1",
+      "lengua": "Zapoteco",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "Saludos y gente",
+      "orden": 1,
+      "variante": "zapoteco del Istmo (diidxazá), contenido de ejemplo sin validar por hablantes",
+      "destino": {
+        "nombre": "Juchitán de Zaragoza",
+        "estado": "Oaxaca",
+        "lat": 16.4333,
+        "lon": -95.0167
+      },
+      "palabras": [
+        {
+          "id": "zap-padiuxi",
+          "termino": "padiúxi",
+          "traduccion": "hola",
+          "audio": "padiuxi"
+        },
+        {
+          "id": "zap-diidxaza",
+          "termino": "diidxazá",
+          "traduccion": "la lengua zapoteca",
+          "audio": "diidxaza"
+        },
+        {
+          "id": "zap-binniza",
+          "termino": "binnizá",
+          "traduccion": "la gente zapoteca",
+          "audio": "binniza"
+        },
+        {
+          "id": "zap-gunaa",
+          "termino": "gunaa",
+          "traduccion": "mujer",
+          "audio": "gunaa"
+        },
+        {
+          "id": "zap-nguiiu",
+          "termino": "nguiiu",
+          "traduccion": "hombre",
+          "audio": "nguiiu"
+        }
+      ]
+    },
+    {
+      "id": "zap-u1-l2",
+      "lengua": "Zapoteco",
+      "unidad": 1,
+      "unidadTitulo": "Primeras palabras",
+      "titulo": "La vida diaria",
+      "orden": 2,
+      "variante": "zapoteco del Istmo (diidxazá), contenido de ejemplo sin validar por hablantes",
+      "destino": {
+        "nombre": "Juchitán de Zaragoza",
+        "estado": "Oaxaca",
+        "lat": 16.4333,
+        "lon": -95.0167
+      },
+      "palabras": [
+        {
+          "id": "zap-nisa",
+          "termino": "nisa",
+          "traduccion": "agua",
+          "audio": "nisa"
+        },
+        {
+          "id": "zap-gueta",
+          "termino": "gueta",
+          "traduccion": "tortilla",
+          "audio": "gueta"
+        },
+        {
+          "id": "zap-guie",
+          "termino": "guie'",
+          "traduccion": "flor",
+          "audio": "guie"
+        },
+        {
+          "id": "zap-bicu",
+          "termino": "bi'cu'",
+          "traduccion": "perro",
+          "audio": "bicu"
+        },
+        {
+          "id": "zap-yoo",
+          "termino": "yoo",
+          "traduccion": "casa",
+          "audio": "yoo"
+        }
+      ]
     }
   ]
 }
